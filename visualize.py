@@ -1850,7 +1850,11 @@ class MorilleVisualizer:
         }
         .cs-dot { width: 12px; height: 12px; border-radius: 50%; flex: none;
                   border: 1px solid rgba(0,0,0,.25); }
-        .cs-diag summary { cursor: pointer; color: #4a554a; margin: 6px 0; }
+        /* list-item : la CSS de Bootstrap 3 met summary en display: block,
+           qui masque le triangle des volets repliables */
+        .cs-diag summary {
+            display: list-item; cursor: pointer; color: #4a554a; margin: 6px 0;
+        }
         .cs-extra summary { color: #1f2a1f; font-weight: 600; }
         .cs-extra-list { margin: 0 0 6px; }
         .cs-legend li.cs-ramp { display: block; padding: 4px 10px 0; }
